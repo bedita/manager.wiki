@@ -4,7 +4,7 @@ Minimal TODO list
 * modules colors: not fixed in css, but dynamic from config - to start in config/app.php - later in API /config
 * ~JS submit form~
 * ~**save**~ and ~**create new**~ operations
-* ~**delete**~ + **trashcan** 
+* ~**delete**~ + ~**trashcan**~
 * error handling, error page - return to login in some cases??
 * success / error messages after write operations (save, delete...)
 * dynamic field inputs - from property type (string, html, int, bool...)
