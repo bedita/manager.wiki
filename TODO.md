@@ -6,7 +6,7 @@ Minimal TODO list
 * ~**save**~ and ~**create new**~ operations
 * ~**delete**~ + ~**trashcan**~
 * error handling, error page - return to login in some cases??
-* success / error messages after write operations (save, delete...)
+* ~success / error messages after write operations (save, delete...)~
 * dynamic field inputs - from property type (string, html, int, bool...)
 * custom views for some object types, or some properties -- also plugins?
 * fields ordering and grouping? defaults + php config?
