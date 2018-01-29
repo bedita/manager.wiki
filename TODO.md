@@ -5,7 +5,7 @@ Minimal TODO list
 * ~JS submit form~
 * ~**save**~ and ~**create new**~ operations
 * ~**delete**~ + ~**trashcan**~
-* error handling, error page - return to login in some cases??
+* ~error handling, error page - return to login in some cases??~
 * ~success / error messages after write operations (save, delete...)~
 * dynamic field inputs - from property type (string, html, int, bool...)
 * custom views for some object types, or some properties -- also plugins?
