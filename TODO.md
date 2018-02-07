@@ -13,5 +13,7 @@ Minimal TODO list
 * fields ordering and grouping? defaults + php config?
 * list filters 
 * relations
+* pagination
+* upload contents
 
 * [minor] **JS/CSS** - deploy on S3/Cloudfront or similar - define deploy tools and steps
