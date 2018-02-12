@@ -2,7 +2,7 @@ Minimal TODO list
 * ~**CSS** tech renew, scss, bundling? SASS + gulp optimizations?~
 * ~**JS** jquery last version~ 
 * **JS** other libs/frameworks for Ajax and some UI stuff?
-* modules colors: not fixed in css, but dynamic from config - to start in config/app.php - later in API /config
+* ~modules colors: not fixed in css, but dynamic from config - to start in config/app.php - later in API /config~
 * ~JS submit form~
 * ~**save**~ and ~**create new**~ operations
 * ~**delete**~ + ~**trashcan**~
