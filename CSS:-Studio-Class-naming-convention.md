@@ -95,7 +95,7 @@ Stessa cosa val per l'html dove possiamo usare posthtml-bem per generare l'html 
     - content-grid/content-list: significato semantico e non di property css
 - usare attributi dell'elemento come modificatori di stile
 
-- legare quando possibile (inteliggentemente) i selettori in ereditarietà diretta ( > ) per dare un minimo di struttura
+- legare quando possibile (intelligentemente) i selettori in ereditarietà diretta ( > ) per dare un minimo di struttura
 
 ### References
 
