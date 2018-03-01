@@ -65,6 +65,12 @@ ovviamente IE ed EDGE non la supportano
 - Permette di usare i css module
 - Permette la creazione di webcomponent (il modo definitivo per incapsulare gli stili)
 
+### ...se la scelta dovesse ricadere nel non usare css module o web components (o bemmificatore) si potrebbe optare per un regolamento di associazione properties in modo tale da escludere class overlapping. Per esempio
+- definire delle properties che nelle classi base devono sempre ridefinite (anche con unset) per tipologia di elemento stilato
+- definire le properties di transition o transform in classi di stato/action da affiancare all'elemento piuttosto che nelle classi specifiche dello stesso
+
+Ovviamente non essendo un CSSista puro potrei aver scritto delle fesserie (siate magnanimi)
+
 ## Conclusioni
 
 Con la scelta di Vue si confina il problema del classNaming esclusivamente allo stile
@@ -93,6 +99,7 @@ Stessa cosa val per l'html dove possiamo usare posthtml-bem per generare l'html 
 - il content ha sempre una classe base e una di modo:
     - main-content: stile base
     - content-grid/content-list: significato semantico e non di property css
+
 - usare attributi dell'elemento come modificatori di stile
 
 - legare quando possibile (intelligentemente) i selettori in ereditarietà diretta ( > ) per dare un minimo di struttura
