@@ -1,5 +1,5 @@
 
-# ClassName convetion (e non solo)
+# ClassName convention (e non solo)
 
 1. Bem
 2. Nested class con figli diretti >
