@@ -4,12 +4,11 @@ TODO list
 
 * views: make Vue and/or Twig live together 
 
-* fields ordering and grouping? defaults + php config?
-* relations
+* attributes and relations ordering and grouping? defaults + php config?
 
 * list filters: `status` on/off/draft
 
-* `folders` module vista ad albero
+* `folders` module, tree view?
 * parent/parents/children relation - tree view??
 
 * logged user profile page
