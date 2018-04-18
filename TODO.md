@@ -4,7 +4,9 @@
 
 * **CSS** frameworks, conventions?
 * views: make Vue and/or Twig live together 
-* object view: attributes and relations ordering and grouping? defaults + php config?
+* object view: 
+   - attributes and relations ordering and grouping? defaults + php config?
+   - add object to relation modal - filter: type, search..., create new?
 * list filters: `status` on/off/draft, object_type if single field query?
 
 ## Modules
