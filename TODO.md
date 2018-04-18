@@ -21,6 +21,7 @@
 
 ## Minor
 
+* success, error message
 * logged user profile page
 * find by `id / uname`
 * alert on page change and unsaved data
