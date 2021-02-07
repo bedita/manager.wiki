@@ -2,7 +2,7 @@
 
 * in `config/projects` create a `.php` configuration file for each project - those files are not under version control
 * the configuration file name can be anything you like, it will not be used or displayed anywhere
-* look in `config/projects/my_project.php.default` or below for an example, in this file you can override almost any configuration key and define new ones with the exception of some keys consumed at bootstrap:
+* look below for an example, in this file you can override almost any configuration key and define new ones with the exception of some keys consumed at bootstrap:
   * `'Cache'`
   * `'Datasources'`
   * `'EmailTransport'`
