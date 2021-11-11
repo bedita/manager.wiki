@@ -22,7 +22,7 @@ Example:
         'color' => '#230637',
         'secondaryColor' => '#d95700',
         'sort' => '-modified',
-        'icon' => 'icon-planet',
+        'icon' => 'icon-cube',
     ],
 ],
 ```
