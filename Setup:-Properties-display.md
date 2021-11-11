@@ -151,6 +151,36 @@ Custom name can be added as key, like 'my_group' or 'some_info' => a tab named `
 
 ## relations
 
+## relations
+
+Relations ordering by relation name.
+Optional keys: 'main', 'aside', '_element'.
+
+Set in 'main' first relations to show on main column, other relations will be appended.
+Set in 'aside' relations to show on right aside column.
+Set in '_element' custom template path per relation.
+
+An example:
+```php
+'Properties' => [
+    'events' => [
+        'relations' => [
+            'main' => [
+                'poster',
+                'has_location',
+            ],
+            'aside' => [
+                'seealso',
+            ],
+            '_element' => [
+                'poster' => 'MyPlugin.Form/posters',
+                'has_location' => 'MyPlugin.Form/locations',
+            ],
+        ],
+    ],
+],
+```
+
 ## filter
 
 ## bulk
