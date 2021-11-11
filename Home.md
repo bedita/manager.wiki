@@ -1,7 +1,5 @@
-# Index
-
-## Setup
+# Setup
 - [Module access by role](https://github.com/bedita/web/wiki/Setup:-Module-Access-by-role)
 
-## CSS
+# CSS
 - [Class naming convention](https://github.com/bedita/web/wiki/CSS:-Studio-Class-naming-convention)
