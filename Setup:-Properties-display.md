@@ -52,13 +52,15 @@ Each module can have setup for `index`, `view`, `relations`, `filter`, `bulk`, `
 ```
 ### core
 
-Put in 'core' the properties you want to always be open on the top of the view of your module. I.e.:
+Put in 'core' the properties you want to always be open on the top of the view of your module.
+You can also set an element to be included in "core" section. I.e.:
 
 ```php
 'Properties' => [
     'documents' => [
         'view' => [
             'core' => [
+                '_element' => 'MyPlugin.Form/documents_view_core',
                 'title',
                 'description',
             ],
@@ -151,8 +153,6 @@ Custom name can be added as key, like 'my_group' or 'some_info' => a tab named `
 
 ## relations
 
-## relations
-
 Relations ordering by relation name.
 Optional keys: 'main', 'aside', '_element'.
 
@@ -183,6 +183,46 @@ An example:
 
 ## filter
 
+Set 'filter' for filters to display. I.e.:
+
+```php
+'Properties' => [
+    'users' => [
+        'filter' => [
+            'status',
+            'roles',
+        ],
+    ],
+],
+```
+
 ## bulk
 
+Bulk actions fields. I.e.:
+
+```php
+'Properties' => [
+    'documents' => [
+        'bulk' => [
+            'status',
+        ],
+    ],
+],
+```
+
 ## fastCreate
+
+Fast create form config is used in side panel, when adding objects to a relation.
+You can customize fields by module: 'required' to set fields that cannot be left empty, 'all' for all fields to show in form.
+I.e.:
+
+```php
+'Properties'
+    'links' => [
+        'fastCreate' => [
+            'required' => ['status', 'url'],
+            'all' => ['status', 'url', 'title', 'description'],
+        ],
+    ],
+],
+``` 
