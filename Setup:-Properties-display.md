@@ -70,11 +70,40 @@ Put in 'core' the properties you want to always be open on the top of the view o
 
 ### publish
 
-'publish' publishing related
+'publish' is used to group fields publishing related. Fields will be in `publish-properties` area in the view. I.e.:
+
+```php
+'Properties' => [
+    'documents' => [
+        'view' => [
+            'publish' => [
+                'uname',
+                'status',
+                'publish_start',
+                'publish_end',
+            ],
+        ],
+    ],
+],
+```
 
 ### advanced
 
-'advanced' for power users
+'advanced' fields can be set in this confit. You can also include a custom element from another plugin, i.e:
+
+```php
+'Properties' => [
+    'documents' => [
+        'view' => [
+            'advanced' => [
+                 // Use custom element in `MyPlugin` to display this group
+                 '_element' => 'MyPlugin/advanced',
+                 'extra_field',
+            ],
+        ],
+    ],
+],
+```
 
 ### other
 
