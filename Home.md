@@ -1,5 +1,5 @@
 # Setup
-- [Multi project](https://github.com/bedita/manager/wiki/Setup:-Multi-Project-setup)
+- [Multi project](https://github.com/bedita/manager/wiki/Multi-Project-setup)
 - [Module access by role](https://github.com/bedita/manager/wiki/Setup:-Module-Access-by-role)
 - [Properties display](https://github.com/bedita/manager/wiki/Setup:-Properties-display)
 
