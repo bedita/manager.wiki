@@ -61,7 +61,6 @@ Put in 'core' the properties you want to always be open on the top of the view o
             'core' => [
                 'title',
                 'description',
-                'body',
             ],
         ],
     ],
@@ -107,12 +106,48 @@ Put in 'core' the properties you want to always be open on the top of the view o
 
 ### other
 
-'other' remaining attributes
+'other' section contains all "remaining attributes" not in other sections, or the fields you set. I.e.:
+```php
+'Properties' => [
+    'documents' => [
+        'view' => [
+            'other' => [
+                 'body',
+            ],
+        ],
+    ],
+],
+```
 
 ### custom
 
-Custom name can be added as key, like 'my_group' or 'some_info' => a tab named `My Group` or `Some Info` will be generated inside any of the groups above an optional '_element' can define a custom view element for this group.
+Custom name can be added as key, like 'my_group' or 'some_info' => a tab named `My Group` or `Some Info` will be generated inside any of the groups above an optional '_element' can define a custom view element for this group. I.e.:
 
+```php
+'Properties' => [
+    'users' => [
+        'view' => [
+            'personal data' => [
+                'person_title',
+                'gender',
+                'birthdate',
+                'vat_number',
+            ],
+            'contact info' => [
+                'phone2',
+                'email2',
+                'website',
+                'street_address',
+                'city',
+                'zipcode',
+                'country',
+                'state_name',
+                'delivery_address',
+            ],
+        ],
+    ],
+],
+```
 
 ## relations
 
