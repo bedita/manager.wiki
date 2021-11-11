@@ -1,5 +1,5 @@
 # Setup
-- [Multi project setup](https://github.com/bedita/manager/wiki/Multi-Project-setup)
+- [Multi project](https://github.com/bedita/manager/wiki/Setup:-Multi-Project-setup)
 - [Module access by role](https://github.com/bedita/web/wiki/Setup:-Module-Access-by-role)
 
 # CSS
