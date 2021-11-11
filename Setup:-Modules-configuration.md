@@ -11,3 +11,18 @@ Array value may contain:
  - 'secondaryColor' - secondary color code
  - 'sort' - sort order to be used in index; use a field name prepending optionl `-` sign to indicate a descendant order, f.i. '-title' will sort by title in reverse alphabetical order (default is '-id')
  - 'icon' - icon code, f.i. `icon-article`, have a look in `webroot/css/be-icons-codes.css` for a complete list of codes
+
+Example:
+```php
+'Modules' => [
+    'planets' => [
+        'label' => 'Our Planets',
+        'shortLabel' => 'pls',
+        'route' => 'my-plugin::planets-list',
+        'color' => '#230637',
+        'secondaryColor' => '#d95700',
+        'sort' => '-modified',
+        'icon' => 'icon-planet',
+    ],
+],
+```
