@@ -50,8 +50,8 @@ Run the latest `bedita/bedita` docker image available:
 ```bash
 docker run -p 8090:80 \
   --env BEDITA_API_KEY=1234567890 \
-  --env BEDITA_ADMIN_USR=bedita \
-  --env BEDITA_ADMIN_PWD=bedita \
+  --env BEDITA_ADMIN_USR=beditatest \
+  --env BEDITA_ADMIN_PWD=beditatestpwd \
   bedita/bedita:4.5.0
 ```
 
