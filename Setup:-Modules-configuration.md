@@ -1,3 +1,5 @@
+Modules configuration can be customized providing a `Modules` configuration in `config/app.php`.
+
 Keys must be actual API endpoint names like `documents`, `users` or `folders`.
 Modules order will follow key order of this configuration.
 In case of core or plugin modules not directly served by ModulesController (generally modules not related to object types) a 'route' attribute can be specified for custom controller and action rules.
