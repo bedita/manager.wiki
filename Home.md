@@ -48,7 +48,11 @@ Check the latest release of `bedita/bedita` at [BEdita Releases](https://github.
 Run the latest `bedita/bedita` docker image available:
 
 ```bash
-docker run -p 8090:80 --env BEDITA_API_KEY=1234567890 --env BEDITA_ADMIN_USR=beditatest --env BEDITA_ADMIN_PWD=beditatestpwd bedita/bedita:4.5.0
+docker run -p 8090:80 \
+  --env BEDITA_API_KEY=1234567890 \
+  --env BEDITA_ADMIN_USR=bedita \
+  --env BEDITA_ADMIN_PWD=bedita \
+  bedita/bedita:4.5.0
 ```
 
 Create a `tests/.env` file with proper environment variables, i.e.:
