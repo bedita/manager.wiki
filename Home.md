@@ -33,6 +33,6 @@ Every module can be customized, as explained in [Modules configuration](https://
 
 Module access can be customized by role. Look at [AccessControl - Module access by role](https://github.com/bedita/manager/wiki/Setup:-Module-Access-by-role).
 
-You can customize properties display. For more details, look at [Properties display](https://github.com/bedita/manager/wiki/Setup:-Properties-display).
+You can customize properties display. For more details, see [Properties display](https://github.com/bedita/manager/wiki/Setup:-Properties-display).
 
 You can use multiple APIs (Projects) for your manager instance. How? follow the instructions on [Multi project](https://github.com/bedita/manager/wiki/Setup:-Multi-Project).
