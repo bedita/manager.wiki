@@ -29,10 +29,10 @@ yarn build
 
 # Setup
 
-Every module can be customized, as explained in [Modules configuration](https://github.com/bedita/manager/wiki/Setup:-Modules-configuration).
+Every module can have a configuration; you can edit it as explained in [Modules configuration](https://github.com/bedita/manager/wiki/Setup:-Modules-configuration).
 
-Module access can be customized by role. Look at [AccessControl - Module access by role](https://github.com/bedita/manager/wiki/Setup:-Module-Access-by-role).
+Module access can be set by role. Look at [AccessControl - Module access by role](https://github.com/bedita/manager/wiki/Setup:-Module-Access-by-role).
 
-You can customize properties display. For more details, see [Properties display](https://github.com/bedita/manager/wiki/Setup:-Properties-display).
+You can edit properties display configuration to change the properties organization in templates. For more details, see [Properties display](https://github.com/bedita/manager/wiki/Setup:-Properties-display).
 
-You can use multiple APIs (Projects) for your manager instance. How? follow the instructions on [Multi project](https://github.com/bedita/manager/wiki/Setup:-Multi-Project).
+A BEM instance can use multiple APIs (Projects). How? see [Multi project](https://github.com/bedita/manager/wiki/Setup:-Multi-Project).
