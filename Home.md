@@ -1,6 +1,6 @@
 *BEdita Manager* (aka *BEM*, or *Manager*) is the official Web application for BEdita API.
 
-This page contains *BEM* install and setup informations.
+This page contains *BEM* install, build and setup informations.
 
 # Install
 
