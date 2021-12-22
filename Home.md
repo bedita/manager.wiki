@@ -27,6 +27,71 @@ yarn build-plugins
 yarn build
 ```
 
+# Serve
+
+## Webserver configuration
+
+Manager document root is `/webroot` folder.
+You can configure a virtual host on webserver to serve manager document root.
+
+Apache example:
+```
+<Directory /var/www/manager>
+    Require all granted
+    AllowOverride All
+</Directory>
+<VirtualHost *:80>
+    ServerName dev.manager.localhost
+    DocumentRoot /var/www/manager/webroot
+</VirtualHost>
+```
+
+Nginx example:
+```
+server {
+    listen 80;
+    listen [::]:80;
+    server_name dev.manager.localhost;
+
+    root /var/www/manager/webroot;
+    index index.html index.php;
+
+    # ...
+}
+```
+
+## Webpack proxy/webserver configuration
+
+You can run manager using yarn and webpack proxy.
+
+Edit `config/.env`, i.e.:
+
+```
+WEBPACK_PROXY_HOST=dev.manager.localhost
+WEBPACK_PROXY_PORT=80
+```
+
+Then, launching `yarn run dev` will open a browser window proxing your `dev.manager.localhost` to `localhost:3000`, i.e.:
+```bash
+$ yarn run dev                                                                                                                                                                                                    yarn run v1.22.11
+webpack --mode development --hot
+--------------------
+ Development Bundle
+--------------------
+[...]
+[Browsersync] Proxying: http://dev.manager.localhost:80
+[Browsersync] Access URLs:
+ --------------------------------------
+       Local: http://localhost:3000
+    External: http://192.168.1.184:3000
+ --------------------------------------
+          UI: http://localhost:3001
+ UI External: http://localhost:3001
+ --------------------------------------
+```
+
+This way, you'll have page auto reload on js and scss changes.
+
 # Setup
 
 Configuration main file is `config/app.php`. Edit it to suite your needs.
