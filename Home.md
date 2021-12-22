@@ -31,7 +31,7 @@ yarn build
 
 Configuration main file is `config/app.php`. Edit it to suite your needs.
 
-Every module can have a configuration overriding the default; you can add or modify [Modules configuration](https://github.com/bedita/manager/wiki/Setup:-Modules-configuration).
+Every module can have a configuration overriding the default; you can modify `config/app.php` as explained in [Modules configuration](https://github.com/bedita/manager/wiki/Setup:-Modules-configuration).
 
 Module access control can be set by role. Look at [Module access by role](https://github.com/bedita/manager/wiki/Setup:-Module-Access-by-role).
 
