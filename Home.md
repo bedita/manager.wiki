@@ -29,9 +29,11 @@ yarn build
 
 # Setup
 
-Every module can have a configuration; you can edit it as explained in [Modules configuration](https://github.com/bedita/manager/wiki/Setup:-Modules-configuration).
+Configuration main file is `config/app.php`. Edit it to suite your needs.
 
-Module access can be set by role. Look at [AccessControl - Module access by role](https://github.com/bedita/manager/wiki/Setup:-Module-Access-by-role).
+Every module can have a configuration overriding the default; you can add or modify [Modules configuration](https://github.com/bedita/manager/wiki/Setup:-Modules-configuration).
+
+Module access control can be set by role. Look at [Module access by role](https://github.com/bedita/manager/wiki/Setup:-Module-Access-by-role).
 
 You can edit properties display configuration to change the properties organization in templates. For more details, see [Properties display](https://github.com/bedita/manager/wiki/Setup:-Properties-display).
 
