@@ -117,7 +117,7 @@ docker run -p 8090:80 \
   --env BEDITA_API_KEY=1234567890 \
   --env BEDITA_ADMIN_USR=beditatest \
   --env BEDITA_ADMIN_PWD=beditatestpwd \
-  bedita/bedita:4.5.0
+  bedita/bedita:4.6.1
 ```
 
 Create a `tests/.env` file with proper environment variables, i.e.:
