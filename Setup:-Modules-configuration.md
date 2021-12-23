@@ -1,3 +1,5 @@
+## Edit configuration
+
 Modules configuration can be customized providing a `Modules` configuration in `config/app.php`.
 
 Keys must be actual API endpoint names like `documents`, `users` or `folders`.

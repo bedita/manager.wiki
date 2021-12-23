@@ -1,3 +1,5 @@
+## Edit configuration
+
 Properties display can be set by `Properties` configuration in `config/app.php`.
 
 Each key represents a module. I.e.:

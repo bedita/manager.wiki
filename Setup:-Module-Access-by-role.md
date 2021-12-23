@@ -1,3 +1,5 @@
+## Edit configuration
+
 Module accesses can be customized per role(s), providing an `AccessControl` configuration in `config/app.php`.
 
 I.e.:
