@@ -52,6 +52,25 @@ Each module can have setup for `index`, `view`, `relations`, `filter`, `bulk`, `
     ],
 ],
 ```
+
+### _hide
+
+'_hide' is a special group of properties to hide fields from display groups. I.e.:
+
+```php
+'Properties' => [
+    'users' => [
+        'view' => [
+            '_hide' => [
+                'fieldname',
+            ],
+        ],
+    ],
+],
+```
+
+Fields specified in `_hide` won't be displayed in module view.
+
 ### core
 
 Put in 'core' the properties you want to always be open on the top of the view of your module.
