@@ -136,3 +136,6 @@ Run tests:
 composer run test // this runs all tests
 vendor/bin/phpunit tests/TestCase/Controller/AppControllerTest.php // this runs tests in a single file
 ```
+
+High level tests should be always performed by developers, anytime something changes, expecially with code refactoring.
+Look at [Tests Cases](https://github.com/bedita/manager/wiki/Tests:-Cases).
