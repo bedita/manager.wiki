@@ -94,9 +94,9 @@ This way, you'll have page auto reload on js and scss changes.
 
 # Setup
 
-Configuration main file is `config/app.php`. Edit it to suite your needs.
+Configuration main file is `config/app.php`. You can customize configuration by editing `config/app_local.php` (or in `config/projects/<projectName>.php` if you use multi project configuration).
 
-Every module can have a configuration overriding the default; you can modify `config/app.php` as explained in [Modules configuration](https://github.com/bedita/manager/wiki/Setup:-Modules-configuration).
+Every module can have a configuration overriding the default; you can modify `config/app_local.php` as explained in [Modules configuration](https://github.com/bedita/manager/wiki/Setup:-Modules-configuration).
 
 Module access control can be set by role. Look at [Module access by role](https://github.com/bedita/manager/wiki/Setup:-Module-Access-by-role).
 
@@ -117,7 +117,7 @@ docker run -p 8090:80 \
   --env BEDITA_API_KEY=1234567890 \
   --env BEDITA_ADMIN_USR=beditatest \
   --env BEDITA_ADMIN_PWD=beditatestpwd \
-  bedita/bedita:4.6.1
+  bedita/bedita:4.7.1
 ```
 
 Create a `tests/.env` file with proper environment variables, i.e.:

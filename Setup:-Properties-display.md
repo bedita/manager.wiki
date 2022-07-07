@@ -1,6 +1,8 @@
 ## Edit configuration
 
-Properties display can be set by `Properties` configuration in `config/app.php`.
+Properties display can be set by `Properties` configuration in `config/app_local.php` (or in `config/projects/<projectName>.php` if you use multi project configuration).
+
+You can also override it directly in your BEdita Manager, at `Admin -> Appearence` page.
 
 Each key represents a module. I.e.:
 ```php

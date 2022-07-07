@@ -1,6 +1,8 @@
 ## Edit configuration
 
-Modules configuration can be customized providing a `Modules` configuration in `config/app.php`.
+Modules configuration can be customized providing a `Modules` configuration in `config/app_local.php` (or in `config/projects/<projectName>.php` if you use multi project configuration).
+
+You can also override it directly in your BEdita Manager, at `Admin -> Appearence` page.
 
 Keys must be actual API endpoint names like `documents`, `users` or `folders`.
 Modules order will follow key order of this configuration.

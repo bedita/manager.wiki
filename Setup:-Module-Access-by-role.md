@@ -1,6 +1,6 @@
 ## Edit configuration
 
-Module accesses can be customized per role(s), providing an `AccessControl` configuration in `config/app.php`.
+Module accesses can be customized per role(s), providing an `AccessControl` configuration in `config/app_local.php` (or in `config/projects/<projectName>.php` if you use multi project configuration).
 
 I.e.:
 
