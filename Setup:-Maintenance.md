@@ -4,8 +4,6 @@ When you set `Maintenance` configuration, a courtesy page is shown with `Mainten
 
 You can set `Maintenance` in `config/app_local.php` (or in `config/projects/<projectName>.php` if you use multi project configuration).
 
-You can also override it directly in your BEdita Manager, at `Admin -> Appearence` page.
-
 I.e.:
 ```php
 'Maintenance' => [
