@@ -17,9 +17,7 @@ Example for php file:
 Example for json (`Admin -> Appearence`):
 ```json
 {
-    "AlertMessage": {
-        "text": "Development Environment",
-        "color": "#498fde"
-    }
+    "text": "Development Environment",
+    "color": "#498fde"
 }
 ```

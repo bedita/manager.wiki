@@ -17,8 +17,6 @@ Example for php file:
 Example for json (`Admin -> Appearence`):
 ```json
 {
-    "Pagination": {
-        "sizeAvailable": [10, 20, 50, 100]
-    }
+    "sizeAvailable": [10, 20, 50, 100]
 }
 ```

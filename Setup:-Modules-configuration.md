@@ -36,16 +36,14 @@ Example for php file:
 Example for json (`Admin -> Appearence`):
 ```json
 {
-    "Modules": {
-        "planets": {
-            "label": "Our Planets",
-            "shortLabel": "pls",
-            "color": "#230637",
-            "secondaryColor": "#d95700",
-            "route": "my-plugin::planets-list",
-            "sort": "-modified",
-            "icon": "icon-cube"
-        }
+    "planets": {
+        "label": "Our Planets",
+        "shortLabel": "pls",
+        "color": "#230637",
+        "secondaryColor": "#d95700",
+        "route": "my-plugin::planets-list",
+        "sort": "-modified",
+        "icon": "icon-cube"
     }
 }
 ```

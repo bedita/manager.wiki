@@ -14,8 +14,6 @@ Example for php file:
 Example for json (`Admin -> Appearence`):
 ```json
 {
-    "Project": {
-        "name": "Gustavo BEdita Manager"
-    }
+    "name": "Gustavo BEdita Manager"
 }
 ```

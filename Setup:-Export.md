@@ -16,8 +16,6 @@ Example for php file:
 Example for json (`Admin -> Appearence`):
 ```json
 {
-    "Export": {
-        "limit": 10000
-    }
+    "limit": 10000
 }
 ```
