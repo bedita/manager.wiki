@@ -236,6 +236,7 @@ Bulk actions fields. I.e.:
     'documents' => [
         'bulk' => [
             'status',
+            'Change language' => 'lang',
         ],
     ],
 ],
