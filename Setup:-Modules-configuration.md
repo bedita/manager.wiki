@@ -1,5 +1,7 @@
 ## Edit configuration
 
+[this guide refers to version **3.4.3** and above]
+
 Modules configuration can be customized providing a `Modules` configuration in `config/app_local.php` (or in `config/projects/<projectName>.php` if you use multi project configuration).
 
 You can also override it directly in your BEdita Manager, at `Admin -> Appearence` page, in json format.
