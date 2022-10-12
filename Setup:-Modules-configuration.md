@@ -33,20 +33,19 @@ Example for php file:
         'sort' => '-modified',
         'icon' => 'icon-cube',
         'sidebar' => [
-            'index' => [
-              [
-                'label' => 'Custom Label',
-                'url' => ['_name': 'custom:name'], // URL can be a named URL array
-              ],
+          'index' => [
+            [
+              'label' => 'Custom Label',
+              'url' => ['_name': 'custom:name'], // URL can be a named URL array
             ],
-           'view' => [
-              [
-                'label' => 'Custom Label',
-                'url' => '/custom-url', // URL can be a relative path or absolute URL
-              ],
+          ],
+          'view' => [
+            [
+              'label' => 'Custom Label',
+              'url' => '/custom-url', // URL can be a relative path or absolute URL
             ],
-       }
-
+          ],
+        ],
     ],
 ],
 ```
@@ -71,12 +70,12 @@ Example for json (`Admin -> Appearence`):
                 }
               }
             ],
-           "view": [
-             {
-               "label": "Custom Label2",
-               "url": "/custom-url"
-             }
-           ],
+            "view": [
+              {
+                "label": "Custom Label2",
+                "url": "/custom-url"
+              }
+            ]
        }
 }
 ```
