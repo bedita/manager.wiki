@@ -10,13 +10,14 @@ In case of core or plugin modules not directly served by ModulesController (gene
 
 Array value may contain:
 
- - 'label' - module label to display, if not set `key` will be used
- - 'shortLabel' - short label, 3 character recommended
- - 'color' - primary color code
- - 'secondaryColor' - secondary color code
- - 'route' - (optional) custom route (named route or absolute/relative URL) used by plugin modules mainly
- - 'sort' - sort order to be used in index; use a field name prepending optionl `-` sign to indicate a descendant order, f.i. '-title' will sort by title in reverse alphabetical order (default is '-id')
- - 'icon' - icon code, f.i. `icon-article`, have a look in `webroot/css/be-icons-codes.css` for a complete list of codes
+ - `'label'` - module label to display, if not set `key` will be used
+ - `'shortLabel'` - short label, 3 character recommended
+ - `'color'` - primary color code
+ - `'secondaryColor'` - secondary color code
+ - `'route'` - custom route (named route or absolute/relative URL) used by plugin modules mainly
+ - `'sort'` - sort order to be used in index; use a field name prepending optionl `-` sign to indicate a descendant order, f.i. '-title' will sort by title in reverse alphabetical order (default is '-id')
+ - `'icon'` - icon code, f.i. `icon-article`, have a look in `webroot/css/be-icons-codes.css` for a complete list of codes
+ - `'sidebar'` - additional custom sidebar links added in modules index and single item view, defined as associative array or JSON object (see below for details)
 
 Example for php file:
 ```php
@@ -29,6 +30,21 @@ Example for php file:
         'route' => 'my-plugin::planets-list',
         'sort' => '-modified',
         'icon' => 'icon-cube',
+        'sidebar' => [
+            'index' => [
+              [
+                'label' => 'Custom Label',
+                'url' => ['_name': 'custom:name'], // URL can be a named URL array
+              ],
+            ],
+           'view' => [
+              [
+                'label' => 'Custom Label',
+                'url' => '/custom-url', // URL can be a relative path or absolute URL
+              ],
+            ],
+       }
+
     ],
 ],
 ```
@@ -43,7 +59,26 @@ Example for json (`Admin -> Appearence`):
         "secondaryColor": "#d95700",
         "route": "my-plugin::planets-list",
         "sort": "-modified",
-        "icon": "icon-cube"
-    }
+        "icon": "icon-cube",
+        "sidebar": {
+            "index": [
+              {
+                "label": "Custom Label",
+                "url": {
+                   "_name": "custom:name"
+                }
+              }
+            ],
+           "view": [
+             {
+               "label": "Custom Label2",
+               "url": "/custom-url"
+             }
+           ],
+       }
 }
 ```
+
+Custom urls in `sidebar.view` are populated with the current object id, with this rule:
+* in case of relative or absolute string url a `/{id}` suffix is added with the current object id
+* in case of named route and item `id: {id}` or `'id' => {id}` is added to the name route via merge
