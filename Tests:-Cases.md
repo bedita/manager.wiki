@@ -81,9 +81,9 @@ Here we provide a list of tests cases (features to test), whenever big refactors
  
 ## Data Modeling
 
- - object types / view and edit
- - relations / view and edit
- - property types / view and delete
+ - object types / create, view and edit
+ - relations / create, view and edit
+ - property types / create, view and delete
  - categories / create, modify, remove
  - tags / create, modify, remove
 
