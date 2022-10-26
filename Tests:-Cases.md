@@ -69,11 +69,14 @@ Here we provide a list of tests cases (features to test), whenever big refactors
 
 ## Administration
 
+ - appearance / change conf
  - applications / create, modify, remove
- - endpoints (readonly)
+ - endpoints / create, modify, remove
  - config / create, modify, remove
  - async jobs - view and remove
  - roles / create, modify, remove
+ - roles modules / modify
+ - endpoint permissions / create, modify, remove
  - clear cache
  
 ## Data Modeling
