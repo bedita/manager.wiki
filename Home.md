@@ -102,6 +102,8 @@ Module access control can be set by role. Look at [Module access by role](https:
 
 You can edit properties display configuration to change the properties organization in templates. For more details, see [Properties display](https://github.com/bedita/manager/wiki/Setup:-Properties-display).
 
+To customize upload restrictions, you can set `uploadAccepted` and `uploadForbidden` configurations. For more details, see [Upload](https://github.com/bedita/manager/wiki/Setup:-Upload).
+
 A BEM instance can use multiple APIs (Projects). How? see [Multi project](https://github.com/bedita/manager/wiki/Setup:-Multi-Project).
 
 # Test
