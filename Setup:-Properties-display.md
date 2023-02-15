@@ -48,7 +48,7 @@ I.e.:
         'options' => [
             'description' => [
                 'label' => 'D E S C R I P T I O N',
-                'type' => 'plaintext',
+                'type' => 'plaintext', // can be plaintext, richtext, email, uri, json, date-time, date, checkbox, enum
                 'readonly' => true,
             ],
             'body' => [
