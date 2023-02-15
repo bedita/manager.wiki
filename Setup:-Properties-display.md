@@ -36,6 +36,29 @@ Each module can have setup for `index`, `view`, `relations`, `filter`, `bulk`, `
 ],
 ```
 
+## options
+
+You can customize properties in form using `options` group.
+You can specify, by property name, the `label` you want to see, the `type` and `readonly` value (true or false).
+I.e.:
+
+```php
+'Properties' => [
+    'documents' => [
+        'options' => [
+            'description' => [
+                'label' => 'D E S C R I P T I O N',
+                'type' => 'plaintext',
+                'readonly' => true,
+            ],
+            'body' => [
+                'type' => 'plaintext',
+            ],
+        ],
+    ],
+],
+```
+
 ## view
 
 ### _keep
