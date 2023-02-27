@@ -110,7 +110,7 @@ A BEM instance can use multiple APIs (Projects). How? see [Multi project](https:
 
 You find BEM tests in `tests` folder.
 
-You can run tests against a docker BEdita API.
+You can run tests against a docker BEdita API (versions 4 or 5).
 Check the latest release of `bedita/bedita` at [BEdita Releases](https://github.com/bedita/bedita/releases).
 Run the latest `bedita/bedita` docker image available:
 
@@ -119,8 +119,17 @@ docker run -p 8090:80 \
   --env BEDITA_API_KEY=1234567890 \
   --env BEDITA_ADMIN_USR=beditatest \
   --env BEDITA_ADMIN_PWD=beditatestpwd \
-  bedita/bedita:4.7.1
+  bedita/bedita:4
 ```
+or
+```bash
+docker run -p 8090:80 \
+  --env BEDITA_API_KEY=1234567890 \
+  --env BEDITA_ADMIN_USR=beditatest \
+  --env BEDITA_ADMIN_PWD=beditatestpwd \
+  bedita/bedita:5
+```
+
 
 Create a `tests/.env` file with proper environment variables, i.e.:
 ```
