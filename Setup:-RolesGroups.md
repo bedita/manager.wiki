@@ -5,8 +5,8 @@ You can organize the roles in groups by settings `RolesGroups` configuration in 
 I.e.:
 ```php
 'RolesGroups' => [
-    'BEdita Manager' => ['admin', 'manager', 'investment', 'marketing', 'portfolio', 'screening', 'visitor'],
-    'Website' => ['advisor', 'company', 'investor', 'lead', 'no_lead'],
+    'BEdita Manager' => ['admin', 'manager', 'guest'],
+    'Website' => ['customer'],
 ],
 ```
 
