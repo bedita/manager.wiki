@@ -9,5 +9,6 @@ Main configuration settings for BEdita Manager
 * [[Pagination|https://github.com/bedita/manager/wiki/Setup:-Pagination]]
 * [[Project|https://github.com/bedita/manager/wiki/Setup:-Project]]
 * [[Properties Display|https://github.com/bedita/manager/wiki/Setup:-Properties-display]]
+* [[Roles Groups|https://github.com/bedita/manager/wiki/Setup:-Roles-Groups]]
 * [[Thumbs|https://github.com/bedita/manager/wiki/Setup:-Thumbs]]
 * [[Upload|https://github.com/bedita/manager/wiki/Setup:-Upload]]
