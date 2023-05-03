@@ -20,6 +20,7 @@ Array value may contain:
  - `'sort'` - sort order to be used in index; use a field name prepending optionl `-` sign to indicate a descendant order, f.i. '-title' will sort by title in reverse alphabetical order (default is '-id')
  - `'icon'` - icon code, f.i. `icon-article`, have a look in `webroot/css/be-icons-codes.css` for a complete list of codes
  - `'sidebar'` - additional custom sidebar links added in modules index and single item view, defined as associative array or JSON object (see below for details)
+ - `'categories'` - customize categories section in module view
 
 Example for php file:
 ```php
@@ -57,30 +58,35 @@ Example for php file:
 Example for json (`Admin -> Appearence`):
 ```json
 {
-    "planets": {
-        "label": "Our Planets",
-        "shortLabel": "pls",
-        "color": "#230637",
-        "secondaryColor": "#d95700",
-        "route": "my-plugin::planets-list",
-        "sort": "-modified",
-        "icon": "icon-cube",
-        "sidebar": {
-            "index": [
-              {
-                "label": "Custom Label",
-                "url": {
-                   "_name": "custom:name"
-                }
-              }
-            ],
-            "view": [
-              {
-                "label": "Custom Label2",
-                "url": "/custom-url"
-              }
-            ]
-       }
+  "planets": {
+    "label": "Our Planets",
+    "shortLabel": "pls",
+    "color": "#230637",
+    "secondaryColor": "#d95700",
+    "route": "my-plugin::planets-list",
+    "sort": "-modified",
+    "icon": "icon-cube",
+    "sidebar": {
+      "index": [
+        {
+          "label": "Custom Label",
+          "url": {
+            "_name": "custom:name"
+          }
+        }
+      ],
+      "view": [
+        {
+          "label": "Custom Label2",
+          "url": "/custom-url"
+        }
+      ],
+      "_element": "Modules/my_custom_planets_sidebar"
+    },
+    "categories": {
+      "_element": "Modules/my_custom_planets_categories"
+    }
+  }
 }
 ```
 
