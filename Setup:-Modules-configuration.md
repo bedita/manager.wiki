@@ -45,6 +45,10 @@ Example for php file:
               'url' => '/custom-url', // URL can be a relative path or absolute URL
             ],
           ],
+          '_element' => 'Modules/my_custom_planets_sidebar', // custom twig template, can be in a plugin too
+        ],
+        'categories' => [
+          '_element' => 'Modules/my_custom_planets_categories', // custom twig template, can be in a plugin too
         ],
     ],
 ],
