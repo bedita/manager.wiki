@@ -2,6 +2,7 @@ Main configuration settings for BEdita Manager
 
 * [[Alert Message|https://github.com/bedita/manager/wiki/Setup:-Alert-Message]]
 * [[Export|https://github.com/bedita/manager/wiki/Setup:-Export]]
+* [[Import Filters|https://github.com/bedita/manager/wiki/Setup:-ImportFilters]]
 * [[Maintenance|https://github.com/bedita/manager/wiki/Setup:-Maintenance]]
 * [[Module Access by Role|https://github.com/bedita/manager/wiki/Setup:-Module-Access-by-role]]
 * [[Modules Configuration|https://github.com/bedita/manager/wiki/Setup:-Modules-configuration]]
