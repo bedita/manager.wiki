@@ -297,4 +297,4 @@ You can force translation for specific fields (not translatable by schema, i.e. 
 ],
 ```
 
-In this example, translatable fields will be all translatable fields by documents `schema.translatable` plus field 'extra'.
+In this example, in translation document view available fields will be: all translatable fields by documents `schema.translatable` plus field 'extra'.
