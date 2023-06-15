@@ -284,7 +284,7 @@ I.e.:
 
 ## translatable
 
-Translatable field for an object are provided by schema.
+Translatable fields for an object are provided by schema.
 You can force translation for specific fields (not translatable by schema, i.e. JSON fields) by adding them to translatable configuration:
 
 ```php
