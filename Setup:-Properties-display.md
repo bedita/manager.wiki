@@ -281,20 +281,3 @@ I.e.:
     ],
 ],
 ```
-
-## translatable
-
-Translatable fields for an object are provided by schema.
-You can force translation for specific fields (not translatable by schema, i.e. JSON fields) by adding them to translatable configuration:
-
-```php
-'Properties' => [
-    'documents' => [
-        'translatable' => [
-            'extra',
-        ],
-    ],
-],
-```
-
-In this example, in translation document view available fields will be: all translatable fields by documents `schema.translatable` plus field 'extra' (i.e. `['title', 'description', 'body', 'extra']`).
