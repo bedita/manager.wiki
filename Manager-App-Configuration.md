@@ -1,6 +1,7 @@
 Main configuration settings for BEdita Manager
 
 * [[Alert Message|https://github.com/bedita/manager/wiki/Setup:-Alert-Message]]
+* [[Clone|https://github.com/bedita/manager/wiki/Setup:-Clone]]
 * [[Export|https://github.com/bedita/manager/wiki/Setup:-Export]]
 * [[Import Filters|https://github.com/bedita/manager/wiki/Setup:-ImportFilters]]
 * [[Maintenance|https://github.com/bedita/manager/wiki/Setup:-Maintenance]]
