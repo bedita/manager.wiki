@@ -1,6 +1,6 @@
 ## Edit configuration
 
-Upload settings can be set by `uploadAccepted` and `uploadForbidden` configurations in `config/app_local.php` (or in `config/projects/<projectName>.php` if you use multi project configuration).
+Upload settings can be set by `uploadAccepted`, `uploadForbidden` and `uploadMaxResolution` configurations in `config/app_local.php` (or in `config/projects/<projectName>.php` if you use multi project configuration).
 
 I.e.:
 ```php
@@ -10,6 +10,7 @@ I.e.:
 'uploadForbidden' => [
     // ...
 ],
+'uploadMaxResolution' => '1920x1080',
 ```
 
 ## Upload accepted
@@ -67,4 +68,14 @@ I.e.:
         'sh',
     ],
 ],
+```
+
+## Upload max resolution
+
+`uploadMaxResolution` is used to set the maximum resolution for images uploaded.
+
+In the following example, the maximum resolution is set to `1920x1080`.
+
+```php
+'uploadMaxResolution' => '1920x1080',
 ```
