@@ -12,6 +12,7 @@ Main configuration settings for BEdita Manager
 * [[Project|https://github.com/bedita/manager/wiki/Setup:-Project]]
 * [[Properties Display|https://github.com/bedita/manager/wiki/Setup:-Properties-display]]
 * [[Roles Groups|https://github.com/bedita/manager/wiki/Setup:-Roles-Groups]]
+* [[Sort Relations|https://github.com/bedita/master/wiki/Setup:-Sort-Relations]]
 * [[Thumbs|https://github.com/bedita/manager/wiki/Setup:-Thumbs]]
 * [[Translators|https://github.com/bedita/manager/wiki/Setup:-Translators]]
 * [[Upload|https://github.com/bedita/manager/wiki/Setup:-Upload]]
