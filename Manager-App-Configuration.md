@@ -17,3 +17,4 @@ Main configuration settings for BEdita Manager
 * [[Thumbs|https://github.com/bedita/manager/wiki/Setup:-Thumbs]]
 * [[Translators|https://github.com/bedita/manager/wiki/Setup:-Translators]]
 * [[Upload|https://github.com/bedita/manager/wiki/Setup:-Upload]]
+* [[UI|https://github.com/bedita/manager/wiki/Setup:-UI]]
