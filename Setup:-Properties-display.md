@@ -36,6 +36,20 @@ Each module can have setup for `index`, `view`, `relations`, `filter`, `bulk`, `
 ],
 ```
 
+## sortable
+
+Set 'sortable' to enable sorting fields in index view of a module. I.e.:
+
+```php
+'Properties' => [
+    'documents' => [
+        'sortable' => ['subtitle', 'description', 'author'],
+    ],
+],
+```
+
+Note: `id`, `title`, `modified` and `date_ranges` are always sortable.
+
 ## options
 
 You can customize properties in form using `options` group.
