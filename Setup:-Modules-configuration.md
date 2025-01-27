@@ -20,6 +20,8 @@ Array value may contain:
  - `'sort'` - sort order to be used in index; use a field name prepending optionl `-` sign to indicate a descendant order, f.i. '-title' will sort by title in reverse alphabetical order (default is '-id')
  - `'icon'` - icon code, f.i. `icon-article`, have a look in `webroot/css/be-icons-codes.css` for a complete list of codes
  - `'sidebar'` - additional custom sidebar links added in modules index and single item view, defined as associative array or JSON object (see below for details)
+ - `'dropupload'` - customize "drop upload" element for specific module
+ - `'multiupload'` - customize "multiple upload page" element for specific module
  - `'categories'` - customize categories section in module view
 
 Example for php file:
@@ -51,6 +53,14 @@ Example for php file:
         'categories' => [
           '_element' => 'Modules/my_custom_planets_categories', // custom twig template, can be in a plugin too
         ],
+    ],
+    'videos' => [
+      'dropupload' => [
+        '_element' => 'MyPlugin.Form/dropupload',
+      ],
+      'multiupload' => [
+        '_element' => 'MyPlugin.Form/multiupload',
+      ],
     ],
 ],
 ```
@@ -85,6 +95,14 @@ Example for json (`Admin -> Appearence`):
     },
     "categories": {
       "_element": "Modules/my_custom_planets_categories"
+    }
+  },
+  "videos": {
+    "dropupload": {
+      "_element": "MyPlugin.Form/dropupload"
+    },
+    "multiupload": {
+      "_element": "MyPlugin.Form/multiupload"
     }
   }
 }
