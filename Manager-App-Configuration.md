@@ -9,6 +9,7 @@ Main configuration settings for BEdita Manager
 * [[Modules Configuration|https://github.com/bedita/manager/wiki/Setup:-Modules-configuration]]
 * [[Multi Project|https://github.com/bedita/manager/wiki/Setup:-Multi-Project]]
 * [[Pagination|https://github.com/bedita/manager/wiki/Setup:-Pagination]]
+* [[Permissions|https://github.com/bedita/manager/wiki/Setup:-Permissions]]
 * [[Project|https://github.com/bedita/manager/wiki/Setup:-Project]]
 * [[Properties Display|https://github.com/bedita/manager/wiki/Setup:-Properties-display]]
 * [[Roles Groups|https://github.com/bedita/manager/wiki/Setup:-Roles-Groups]]
