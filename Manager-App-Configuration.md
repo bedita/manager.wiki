@@ -12,6 +12,7 @@ Main configuration settings for BEdita Manager
 * [[Permissions|https://github.com/bedita/manager/wiki/Setup:-Permissions]]
 * [[Project|https://github.com/bedita/manager/wiki/Setup:-Project]]
 * [[Properties Display|https://github.com/bedita/manager/wiki/Setup:-Properties-display]]
+* [[Richeditor|https://github.com/bedita/manager/wiki/Setup:-Richeditor]]
 * [[Roles Groups|https://github.com/bedita/manager/wiki/Setup:-Roles-Groups]]
 * [[Schema|https://github.com/bedita/master/wiki/Setup:-Schema]]
 * [[Sort Relations|https://github.com/bedita/master/wiki/Setup:-Sort-Relations]]
