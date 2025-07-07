@@ -167,6 +167,23 @@ You can also set an element to be included in "core" section. I.e.:
 ],
 ```
 
+### custom history
+
+If you want to customize the history section, you can set a custom element to be used in the history tab of the view.
+You can set it in the 'view' section of your module properties, like this:
+
+```php
+'Properties' => [
+    'documents' => [
+        'view' => [
+            'history' => [
+                '_element' => 'MyPlugin.Form/history',
+            ],
+        ],
+    ],
+],
+```
+
 ### custom
 
 Custom name can be added as key, like 'my_group' or 'some_info' => a tab named `My Group` or `Some Info` will be generated inside any of the groups above an optional '_element' can define a custom view element for this group. I.e.:
