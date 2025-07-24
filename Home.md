@@ -98,6 +98,8 @@ Configuration main file is `config/app.php`. You can customize configuration by 
 
 Every module can have a configuration overriding the default; you can modify `config/app_local.php` as explained in [Modules configuration](https://github.com/bedita/manager/wiki/Setup:-Modules-configuration).
 
+Api Proxy configuration is used to allow or block specific API endpoints methods. You can decide which methods are allowed or blocked per endpoint. Default is to trust methods by `/api/home` response, considering `hints.allow` values. See [ApiProxy](https://github.com/bedita/manager/wiki/Setup:-ApiProxy).
+
 Module access control can be set by role. Look at [Module access by role](https://github.com/bedita/manager/wiki/Setup:-Module-Access-by-role).
 
 You can edit properties display configuration to change the properties organization in templates. For more details, see [Properties display](https://github.com/bedita/manager/wiki/Setup:-Properties-display).
