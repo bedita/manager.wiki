@@ -36,6 +36,28 @@ Each module can have setup for `index`, `view`, `relations`, `filter`, `bulk`, `
 ],
 ```
 
+You can also include relations in index view columns, by specifying an object instead of a string in the configuration. An example follows:
+
+```php
+'Properties' => [
+    'documents' => [
+        'index' => [
+            'title',
+            'description',
+            'has_author' => [
+                'name',
+                'surname',
+                'email',
+            ],
+            'has_picture' => [
+                'media_url',
+                'title',
+            ],
+        ],
+    ],
+],
+```
+
 ## options
 
 You can customize properties in form using `options` group.
