@@ -118,6 +118,22 @@ I.e.:
 
 Fields specified in `_hide` won't be displayed in module view.
 
+### title
+
+You can set a custom title element to render the title section. I.e.:
+
+```php
+'Properties' => [
+    'documents' => [
+        'view' => [
+            'title' => [
+                '_element' => 'MyPlugin.Form/custom_title',
+            ],
+        ],
+    ],
+],
+```
+
 ### core
 
 Put in 'core' the properties you want to always be open on the top of the view of your module.
