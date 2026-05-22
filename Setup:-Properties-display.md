@@ -336,3 +336,17 @@ I.e.:
     ],
 ],
 ```
+
+## translatable
+
+If you want to force a property to be translatable, you can set it in the 'translatable' section of your module properties, like this:
+
+```php
+'Properties' => [
+    'documents' => [
+        'translatable' => [
+            'my_field',
+        ],
+    ],
+],
+```
